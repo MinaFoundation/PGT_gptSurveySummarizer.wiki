@@ -18,8 +18,6 @@ Your participation will help pave the way for better discussions that will take 
 
 <img width="984" alt="image" src="https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/f6b23576-b7a9-4dee-82e1-2bd6ebd75ff9">
 
-![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/f8ccb451-e19c-405e-81d9-a96b585196b5)
-
 ***
 
 ## How will the results be Gathered?
