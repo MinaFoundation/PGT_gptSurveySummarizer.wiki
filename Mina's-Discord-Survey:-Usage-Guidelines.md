@@ -1,5 +1,5 @@
 ## What are the Mina Discord surveys?
-The Governance team of Mina Foundation, is trialing feedback-gathering by using a Discord bot with surveying features. It can be used to create questions with open-ended answers on any topic to collect comments from the broader community and summarize their general sentiment about the discussed topic. 
+The Protocol Governance team of Mina Foundation, is trialing feedback-gathering by using a Discord bot with surveying features. It can be used to create questions with open-ended answers on any topic to collect comments from the broader community and summarize their general sentiment about the discussed topic. 
 
 This is a testing version that will be improved over time, so please don’t hesitate to share your thoughts about using the bot! 
 
