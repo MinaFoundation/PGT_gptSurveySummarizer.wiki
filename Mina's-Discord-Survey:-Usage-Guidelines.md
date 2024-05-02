@@ -16,7 +16,10 @@ Your participation will help pave the way for better discussions that will take 
 3. Click on each one the 3 survey responses. The ideal is that you respond to all the questions presented on the channel. 
 4. Once you have filled in your answers, you will see the Submit button to the right of the bottom of the answer field. Click on submit answer.
 
-<img width="984" alt="image" src="https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/f6b23576-b7a9-4dee-82e1-2bd6ebd75ff9">
+![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/517181b3-2c12-4a25-b7eb-5190aa35a7d4)
+
+![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/3f5fd02c-30b9-47a0-976b-d4c08d3ef9d1)
+
 
 ***
 
