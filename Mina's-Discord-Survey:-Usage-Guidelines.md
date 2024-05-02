@@ -11,17 +11,14 @@ Your participation will help pave the way for better discussions that will take 
 ***
 
 ## How do I vote in the survey?
-1. Make sure you have access to the [Mina’s discord server](https://discord.gg/WddJqts5)
-2. Go to survey channel XXXX where the survey is posted 
-3. Click on one or multiple survey responses. The ideal is that you respond to all the questions presented on the channel. 
-4. Once you have selected or filled in your answer, you will see the Submit button to the right of the bottom of the answer field. Click on submit answer.
-5. You will know when your vote has passed once the discord bot tells you that your answer has been successfully added.
+1. Make sure you have access to the [Mina’s discord server](https://discord.gg/WddJqts5),
+2. Go to the Protocol Governance survey channel: [protocol-governance-surveys](https://discord.gg/bjbxeyAV)  where the survey is posted, read the channel’s welcome message,
+3. Click on each one the 3 survey responses. The ideal is that you respond to all the questions presented on the channel. 
+4. Once you have filled in your answers, you will see the Submit button to the right of the bottom of the answer field. Click on submit answer.
 
 <img width="984" alt="image" src="https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/f6b23576-b7a9-4dee-82e1-2bd6ebd75ff9">
 
 ![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/f8ccb451-e19c-405e-81d9-a96b585196b5)
-
-![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/fcd6e2b7-e76d-4439-8d98-b902aebf0164)
 
 ***
 
