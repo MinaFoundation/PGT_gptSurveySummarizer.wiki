@@ -6,13 +6,13 @@ This is a testing version that will be improved over time, so please don’t hes
 ***
 
 ## Why should I give my opinion in this survey?
-Your participation will help pave the way for better discussions that will take place in the Mina protocol.
+The post on [Protocol Governance](https://minaprotocol.com/blog/next-steps-mina-protocol-governance) is the starting point to talk about protocol governance in Mina. Your participation will help pave the way for better protocol governance discussions and to help design all governance processes that will take place in the Mina protocol.
 
 ***
 
 ## How do I vote in the survey?
 1. Make sure you have access to the [Mina’s discord server](https://discord.gg/WddJqts5),
-2. Go to the Protocol Governance survey channel: [protocol-governance-surveys]where the survey is posted, read the channel’s welcome message,
+2. Go to the Protocol Governance survey channel: [[protocol-governance-survey](https://discord.com/invite/bjbxeyAV)] where the survey is posted, read the channel’s welcome message,
 3. Click on each one the 3 survey responses. The ideal is that you respond to all the questions presented on the channel. 
 4. Once you have filled in your answers, you will see the Submit button to the right of the bottom of the answer field. Click on submit answer.
 
@@ -23,12 +23,12 @@ Your participation will help pave the way for better discussions that will take 
 ***
 
 ## How will the results be Gathered?
-The survey channel has a bot,  the bot is designed to facilitate survey creation, response collection, and summarization within the Discord environment. This bot integrates with the ChatGPT API to analyze open-ended responses, thereby automating the sentiment analysis process.
+The [Protocol Governance survey channel](https://discord.gg/bjbxeyAV) has a bot,  the bot is designed to facilitate survey creation, response collection, and summarization within the Discord environment. This bot integrates with the ChatGPT API to analyze open-ended responses, thereby automating the sentiment analysis process.
 
 ***
 
 ## When will the results be released?
-xx 2024, once the survey is closed.
+May 20th 2024, once the survey is closed.
 
 
 ***
@@ -48,7 +48,7 @@ After the initial trial runs of the Discord bot, we’ll extend its functionalit
 No, there is no option to vote anonymously at this time. Your Discord handle is your identifier.
 
 ### How long can a survey be open for?
-The survey creator chooses how long they want the survey to be open when they create the survey. The survey creator can choose to end the survey early at any time. Unless terminated early, a survey can be open for up to 1 week or more. 
+The survey creator chooses how long they want the survey to be open when they create the survey. The survey creator can choose to end the survey early at any time. Unless terminated early, a survey can be open for up to 1 week or more. For the blogpost feedback, the survey will be open in 2024 from May2nd to May 20th. 
 
 ### What's the idea of having this type of bot+AI on Mina’s discord?
 To unlock the full potential of community governance within the Mina Protocol ecosystem through an innovative tool.
