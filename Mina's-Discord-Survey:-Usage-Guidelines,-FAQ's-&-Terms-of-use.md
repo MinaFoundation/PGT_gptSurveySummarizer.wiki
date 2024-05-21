@@ -28,7 +28,7 @@ The [Protocol Governance survey channel](https://discord.gg/bjbxeyAV) has a bot,
 ***
 
 ## When will the results be released?
-May 20th 2024, once the survey is closed.
+May 31st 2024, once the survey is closed.
 
 
 ***
@@ -48,7 +48,7 @@ After the initial trial runs of the Discord bot, we’ll extend its functionalit
 No, there is no option to vote anonymously at this time. Your Discord handle is your identifier.
 
 ### How long can a survey be open for?
-The survey creator chooses how long they want the survey to be open when they create the survey. The survey creator can choose to end the survey early at any time. Unless terminated early, a survey can be open for up to 1 week or more. For the blogpost feedback, the survey will be open in 2024 from May2nd to May 20th. 
+The survey creator chooses how long they want the survey to be open when they create the survey. The survey creator can choose to end the survey early at any time. Unless terminated early, a survey can be open for up to 1 week or more. For the blogpost feedback, the survey will be open in 2024 from May2nd to May 31st. 
 
 ### What's the idea of having this type of bot+AI on Mina’s discord?
 To unlock the full potential of community governance within the Mina Protocol ecosystem through an innovative tool.
