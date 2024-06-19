@@ -20,6 +20,11 @@ The post on [Protocol Governance](https://minaprotocol.com/blog/next-steps-mina-
 
 ![image](https://github.com/MinaFoundation/gptSurveySummarizer/assets/166489186/097bda53-64e9-483b-b089-b0fcc82cee5b)
 
+
+**Video Explainer:** (it will take you to discord)
+
+https://discord.com/channels/484437221055922177/1229759092214599720/1245687946401681440
+
 ***
 
 ## How will the results be Gathered?
