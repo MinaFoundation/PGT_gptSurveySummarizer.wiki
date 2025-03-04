@@ -42,11 +42,25 @@
 <img width="693" alt="image" src="https://github.com/user-attachments/assets/866d14e3-eb02-40d9-be46-67726398fca9" />
 
 **1. Public results:** You can use this to show people general categorized summaries of surveys. 
+
 **2. High level results:** You can use this to show people, High level summaries of surveys. 
+
 **3. MF data:** To view the responses with raw data txt file and users' discord handles.
+
 **4. Start autopost** To start auto-posting the responses view. It is working based on which channel you used. For example, if you use it in a forum channel, it will be activated in that channel.
+
 **5. Stop autopost:** To stop auto-posting the responses view. For example, if you use it in a forum channel, it will be activated in that channel.
+
 
 **Survey Leaderboard**
 
 <img width="794" alt="image" src="https://github.com/user-attachments/assets/c2e65513-5b40-4364-b604-58797322d2dc" />
+
+**1. Create a leaderboard:** To create a leaderboard with the list of people responding to surveys
+
+**2. Edit survey count:** To edit the number of surveys responded by a user
+
+**3. View general survey counts:** To view all users' survey countsthat have  not responded via Discord
+
+**4. View discord survey counts:** To view all users' survey count responded via Discord
+
